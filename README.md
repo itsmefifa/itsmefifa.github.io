@@ -27,9 +27,13 @@ scripts/prepare_site.py            Stage referenced public files in dist/
 
 ## Design
 
-White editorial canvas, DM Sans typography, blue `#4285F4` accents, and sparse
-yellow `#FBBC04` endpoint markers. Small text uses charcoal/gray for contrast;
-blue remains in rules, underlines, borders, and focus indicators.
+The portfolio uses DM Sans on white with blue `#0946DF` for the surname, primary
+action, links and focus indicators. Yellow `#FFBB05` marks the ends of section
+rules and the portrait frame. The original portrait is cropped in CSS.
+
+Language scores live in the About section at `/#language-test-scores`. Keep the
+score and breakdown together in the homepage article. Link to that article
+from the archive so future corrections only need to be made in one place.
 
 Navigation: Experience · Case studies · Research · About · Contact, with a résumé
 utility link. Existing homepage section/project fragments remain as summaries or
