@@ -44,7 +44,14 @@
       if (!header.contains(event.relatedTarget)) closeMenu(false);
     });
     var desktop = window.matchMedia('(min-width: 761px)');
-    function onBreakpointChange() { closeMenu(false); }
+    var desktopNext = menu.nextElementSibling;
+    function onBreakpointChange() {
+      closeMenu(false);
+      // Match the visual order so Tab reaches the open links after the mobile toggle.
+      if (desktop.matches) menu.parentNode.insertBefore(menu, desktopNext);
+      else toggle.after(menu);
+    }
+    if (!desktop.matches) onBreakpointChange();
     if (desktop.addEventListener) desktop.addEventListener('change', onBreakpointChange);
     else desktop.addListener(onBreakpointChange);
     document.body.classList.add('nav-enhanced');
